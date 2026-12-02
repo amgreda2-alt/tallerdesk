@@ -1,0 +1,14 @@
+{
+  "name": "tallerdesk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Gestión de reparaciones para un taller de barrio",
+  "type": "module",
+  "engines": { "node": ">=24 <27" },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "demo:seed": "node src/seed.js",
+    "test": "node --test"
+  }
+}
